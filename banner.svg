@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Super AI — a full-stack AI chat platform">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#05060E"/><stop offset="1" stop-color="#070A16"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#818CF8"/><stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#818CF8" stop-opacity="0.22"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.13"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<circle cx="1040" cy="70" r="230" fill="url(#glowA)"/>
+<circle cx="150" cy="310" r="210" fill="url(#glowB)"/>
+<rect x="60" y="40" width="110" height="3" rx="1.5" fill="url(#accent)"/>
+<text x="60" y="70" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="2.4" fill="#818CF8">AI PLATFORM · FULL STACK</text>
+<text x="60" y="126" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF">SUPER AI</text>
+<text x="60" y="166" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94A3B8">Chat, documents, tools and voice — in one studio</text>
+<rect x="60" y="196" width="101" height="32" rx="16" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/><text x="110.5" y="217" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#22D3EE">Next.js 14</text><rect x="171" y="196" width="78" height="32" rx="16" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/><text x="210.0" y="217" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#22D3EE">FastAPI</text><rect x="259" y="196" width="48" height="32" rx="16" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/><text x="283.0" y="217" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#22D3EE">RAG</text><rect x="317" y="196" width="138" height="32" rx="16" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/><text x="386.0" y="217" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#22D3EE">4 LLM Providers</text>
+<rect x="788" y="36" width="352" height="214" rx="16" fill="#0A0F1E" fill-opacity="0.72" stroke="#818CF8" stroke-opacity="0.24"/>
+<rect x="788" y="58" width="3" height="46" rx="1.5" fill="url(#accent)"/>
+<text x="816" y="70" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10" letter-spacing="2" fill="#64748B">PROJECT</text>
+<text x="1114" y="76" text-anchor="end" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#22D3EE">6</text>
+<line x1="816" y1="88" x2="1114" y2="88" stroke="#818CF8" stroke-opacity="0.18"/>
+<text x="816" y="118" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10" letter-spacing="1.6" fill="#64748B">STACK</text><text x="816" y="137" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">Next.js · FastAPI</text><text x="816" y="158" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10" letter-spacing="1.6" fill="#64748B">DOMAIN</text><text x="816" y="177" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">AI Platform</text><text x="816" y="198" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10" letter-spacing="1.6" fill="#64748B">TYPE</text><text x="816" y="217" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#E6EDF3">Full-Stack App</text>
+<rect x="816" y="232" width="86" height="3" rx="1.5" fill="url(#accent)"/>
+<text x="60" y="274" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.6" fill="#5B6B7F">Muhammad Adil</text>
+<text x="1140" y="274" text-anchor="end" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="0.6" fill="#5B6B7F">github.com/adilkhattak42201-del</text>
+</svg>
